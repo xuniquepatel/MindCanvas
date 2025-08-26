@@ -1,6 +1,6 @@
 # NeuroCanvas Infinity
 
-NeuroCanvas Infinity is an **AI-powered SaaS application** that brings multiple creative tools into a single workspace. It is designed to help writers, designers, and professionals automate content generation and image editing tasks with ease.
+NeuroCanvas Infinity is an **AI-powered SaaS application** that brings multiple creative tools into a single workspace. It is designed to help writers, designers and professionals automate content generation and image editing tasks with ease.
 
 ---
 
