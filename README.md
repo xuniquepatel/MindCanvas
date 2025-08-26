@@ -5,14 +5,15 @@ NeuroCanvas Infinity is an **AI-powered SaaS application** that brings multiple 
 ---
 
 ## 🚀 Features
+- **User Authentication** – Secure sign-up, login, and profile management with Clerk.
+- **Subscription Billing** – Premium features available via subscriptions.  
 - **Article Generator** – Generate articles based on title and length.  
-- **Blog Title Generator** – Create blog titles from keywords and categories.  
-- **Image Generator** – Generate AI-based images from prompts.  
+- **Blog Title Generator** – Create blog titles from keywords and categories.
 - **Background Remover** – Remove backgrounds from uploaded images.  
+- **Image Generator** – Generate AI-based images from prompts.  
 - **Object Remover** – Erase unwanted objects from images.  
 - **Resume Analyzer** – Upload resumes and get instant AI-driven analysis.  
-- **Subscription Billing** – Premium features available via subscriptions.  
-- **User Authentication** – Secure sign-up, login, and profile management with Clerk.  
+
 
 ---
 
