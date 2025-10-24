@@ -25,3 +25,7 @@ NeuroCanvas is an **AI-powered SaaS application** that brings multiple creative 
 - **AI APIs:** Google Gemini API, Clipdrop API  
 
 ---
+
+> **Public URL:** https://neuro-canvas-ashy.vercel.app/
+
+---
